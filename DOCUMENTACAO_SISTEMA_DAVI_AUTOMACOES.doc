@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Documentação do Sistema Davi Automações</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #111827;
+            line-height: 1.55;
+            margin: 40px;
+        }
+
+        h1 {
+            color: #0b1f33;
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        h2 {
+            color: #1e6091;
+            font-size: 20px;
+            margin-top: 28px;
+            border-bottom: 1px solid #cbd5e1;
+            padding-bottom: 4px;
+        }
+
+        h3 {
+            color: #0b1f33;
+            font-size: 15px;
+            margin-top: 18px;
+        }
+
+        p,
+        li {
+            font-size: 12pt;
+        }
+
+        code {
+            background: #f1f5f9;
+            padding: 2px 5px;
+            border-radius: 4px;
+        }
+
+        .subtitle {
+            color: #475569;
+            font-size: 14pt;
+            margin-bottom: 24px;
+        }
+
+        .meta {
+            background: #f5f8fb;
+            border: 1px solid #cbd5e1;
+            padding: 14px;
+            margin: 18px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Documentação do Sistema Davi Automações</h1>
+    <p class="subtitle">Documento técnico detalhado do website Front-End acadêmico desenvolvido com HTML5, CSS3 e JavaScript puro.</p>
+
+    <div class="meta">
+        <p><strong>Nome do sistema:</strong> Davi Automações.</p>
+        <p><strong>Criador do sistema:</strong> Davi.</p>
+        <p><strong>Tipo de projeto:</strong> Website institucional fictício.</p>
+        <p><strong>Área temática:</strong> tecnologia, automações, dados, dashboards e performance empresarial.</p>
+    </div>
+
+    <h2>1. Apresentação</h2>
+    <p>O sistema Davi Automações foi criado como atividade acadêmica da disciplina de Programação Front-End. Ele representa uma empresa fictícia especializada em automações, monitoramento operacional, análise de indicadores e melhoria de performance empresarial.</p>
+    <p>O projeto foi desenvolvido para demonstrar a construção de um website completo, responsivo e interativo usando apenas tecnologias fundamentais do Front-End: HTML5, CSS3 e JavaScript puro.</p>
+
+    <h2>2. Objetivo do Sistema</h2>
+    <p>O objetivo do sistema é apresentar uma solução institucional fictícia com quatro páginas interligadas, navegação funcional, layout responsivo, formulário validado no navegador, efeitos interativos e documentação técnica.</p>
+    <p>O projeto também tem como finalidade demonstrar boas práticas de organização de código, separação entre estrutura, estilo e comportamento, aplicação de SEO básico e acessibilidade inicial.</p>
+
+    <h2>3. Estrutura Geral</h2>
+    <p>O sistema é composto pelos seguintes arquivos e diretórios:</p>
+    <ul>
+        <li><strong>index.html:</strong> página inicial.</li>
+        <li><strong>sobre.html:</strong> página institucional.</li>
+        <li><strong>servicos.html:</strong> página de serviços.</li>
+        <li><strong>contato.html:</strong> página de contato e formulário.</li>
+        <li><strong>versao-mobile.html:</strong> página de demonstração mobile em formato de tela de celular.</li>
+        <li><strong>css/style.css:</strong> arquivo central de estilos.</li>
+        <li><strong>js/script.js:</strong> arquivo central de funcionalidades JavaScript.</li>
+        <li><strong>assets/img/davi-dashboard.svg:</strong> ilustração própria do projeto.</li>
+        <li><strong>README.md:</strong> instruções e visão geral.</li>
+        <li><strong>RELATORIO_TECNICO.md:</strong> relatório acadêmico detalhado.</li>
+        <li><strong>DOCUMENTACAO_SISTEMA_DAVI_AUTOMACOES.doc:</strong> documentação do sistema em formato de documento.</li>
+        <li><strong>LINK_VERSAO_MOBILE.txt:</strong> arquivo com o link local da versão mobile em formato de celular.</li>
+        <li><strong>davi-automacoes.zip:</strong> pacote final para entrega.</li>
+    </ul>
+
+    <h2>4. Páginas do Website</h2>
+
+    <h3>4.1 Página Inicial</h3>
+    <p>A página inicial apresenta a marca Davi Automações, a proposta de valor do sistema, soluções principais, indicadores fictícios, diferenciais e chamada para contato. Ela funciona como porta de entrada do website.</p>
+
+    <h3>4.2 Página Sobre</h3>
+    <p>A página Sobre apresenta a história fictícia da empresa, sua missão, visão, valores e metodologia de trabalho. A página reforça a proposta institucional e usa uma ilustração SVG própria.</p>
+
+    <h3>4.3 Página Serviços</h3>
+    <p>A página Serviços apresenta soluções organizadas em cards. Os serviços incluem monitoramento operacional, análise de performance, dashboards, análise de dados, automação de processos e inteligência operacional.</p>
+
+    <h3>4.4 Página Contato</h3>
+    <p>A página Contato apresenta dados fictícios de Goianira-GO e um formulário validado com JavaScript. O formulário não envia dados para servidores externos.</p>
+
+    <h3>4.5 Página de Visualização Mobile</h3>
+    <p>A página versao-mobile.html foi criada para mostrar o website com aparência e proporção de tela de celular, mesmo quando o projeto é aberto em um computador. Ela utiliza uma moldura de smartphone e carrega as páginas principais em um iframe com largura de 390px.</p>
+    <p>Essa página permite alternar entre Início, Sobre, Serviços e Contato, facilitando a apresentação do layout mobile durante a avaliação acadêmica.</p>
+
+    <h2>5. Tecnologias Utilizadas</h2>
+    <ul>
+        <li><strong>HTML5:</strong> usado para estruturar semanticamente as páginas, com uso de header, nav, main, section, article, aside, figure, footer e form.</li>
+        <li><strong>CSS3:</strong> usado para layout, paleta visual, responsividade, Flexbox, CSS Grid, variáveis CSS, media queries e estados de interação.</li>
+        <li><strong>JavaScript puro:</strong> usado para menu mobile, botão voltar ao topo, animação durante a rolagem e validação do formulário.</li>
+    </ul>
+    <p>Não foram utilizados React, Vue, Angular, Bootstrap, Tailwind ou frameworks equivalentes, pois a atividade avalia diretamente HTML, CSS e JavaScript.</p>
+
+    <h2>6. Identidade Visual</h2>
+    <p>A identidade visual utiliza preto, branco e azul inverno. Essa paleta foi escolhida para transmitir tecnologia, sobriedade e profissionalismo.</p>
+    <p>O design utiliza cards, botões com estados de interação, bordas discretas, sombras moderadas e hierarquia visual clara. A interface foi planejada para ser limpa e fácil de apresentar em contexto acadêmico.</p>
+
+    <h2>7. Responsividade</h2>
+    <p>A responsividade foi implementada com CSS Grid, Flexbox, unidades relativas, função clamp e media queries. O layout se adapta a desktop, tablet e smartphone.</p>
+    <p>Em telas menores, o menu se transforma em hamburger, os cards passam a ocupar uma coluna e os botões se ajustam para facilitar o toque em dispositivos móveis.</p>
+    <p>Além disso, foi criada a página versao-mobile.html para exibir o site em uma moldura de celular. Essa visualização usa largura de 390px e permite conferir o comportamento mobile sem depender das ferramentas de desenvolvedor do navegador.</p>
+
+    <h2>8. Funcionalidades JavaScript</h2>
+    <h3>8.1 Menu Mobile</h3>
+    <p>O menu mobile é aberto e fechado por JavaScript. O botão atualiza o atributo aria-expanded e o menu fecha automaticamente quando um link é selecionado.</p>
+
+    <h3>8.2 Botão Voltar ao Topo</h3>
+    <p>O botão aparece após rolagem da página e retorna suavemente ao início quando acionado.</p>
+
+    <h3>8.3 Animação Durante a Rolagem</h3>
+    <p>A animação usa IntersectionObserver para revelar cards e seções quando entram na área visível da tela.</p>
+
+    <h3>8.4 Validação do Formulário</h3>
+    <p>O formulário valida nome, e-mail, telefone, assunto e mensagem. Campos inválidos recebem mensagens próximas e destaque visual.</p>
+
+    <h2>9. Regra do Telefone</h2>
+    <p>O telefone aceita DDD e número, com ou sem o código nacional 55. Exemplos válidos:</p>
+    <ul>
+        <li>55 62 981232988</li>
+        <li>55 62981232988</li>
+        <li>62 981232988</li>
+        <li>(62) 98123-2988</li>
+    </ul>
+    <p>Exemplo inválido: 123.</p>
+
+    <h2>10. Dados Fictícios</h2>
+    <p><strong>Endereço fictício:</strong> Rua dos Ipês, 245 - Setor Central, Goianira - GO.</p>
+    <p><strong>Telefone fictício:</strong> 55 62 98123-2988.</p>
+    <p><strong>E-mail fictício:</strong> contato@daviautomacoes.example.</p>
+    <p>Esses dados foram criados apenas para uso no projeto acadêmico e não representam informações reais.</p>
+
+    <h2>11. SEO Básico</h2>
+    <p>Cada página possui title próprio, meta description, meta viewport, Open Graph básico, HTML semântico, hierarquia de headings e links descritivos.</p>
+    <p>A imagem usada na página Sobre possui atributo alt descritivo.</p>
+
+    <h2>12. Acessibilidade</h2>
+    <p>O projeto inclui labels associados aos campos, aria-label, aria-expanded, aria-invalid, mensagens de erro textuais, estados focus-visible e respeito a prefers-reduced-motion.</p>
+    <p>Os erros do formulário não dependem apenas de cor, pois apresentam mensagens próximas aos campos.</p>
+
+    <h2>13. Originalidade e Direitos Autorais</h2>
+    <p>O conteúdo textual foi criado para o contexto fictício da Davi Automações. O projeto não utiliza Lorem Ipsum, textos copiados de empresas reais, imagens externas, marcas registradas, logotipos de terceiros ou templates prontos.</p>
+    <p>A ilustração davi-dashboard.svg foi criada dentro do projeto. O design foi construído com CSS próprio. Assim, o sistema segue as normas de originalidade e evita uso indevido de materiais protegidos por direitos autorais, marcas ou patentes.</p>
+
+    <h2>14. Testes Recomendados</h2>
+    <ul>
+        <li>Verificar sintaxe do JavaScript com <code>node --check js/script.js</code>.</li>
+        <li>Testar navegação entre as quatro páginas.</li>
+        <li>Testar o menu mobile em tela reduzida.</li>
+        <li>Testar o formulário vazio, com telefone inválido e com telefone válido.</li>
+        <li>Verificar se o botão voltar ao topo aparece durante a rolagem.</li>
+        <li>Verificar se as animações aparecem suavemente no scroll.</li>
+        <li>Confirmar ausência de links internos quebrados.</li>
+        <li>Confirmar ausência de referências ao nome antigo do sistema.</li>
+        <li>Abrir http://localhost:5500/versao-mobile.html para testar a versão mobile em formato de tela de celular.</li>
+    </ul>
+
+    <h2>15. Link da Versão Mobile</h2>
+    <p>O projeto é responsivo e, portanto, usa os mesmos arquivos para desktop e mobile. Para facilitar a avaliação, foi criado um link específico de demonstração mobile:</p>
+    <p><strong>http://localhost:5500/versao-mobile.html</strong></p>
+    <p>Essa página exibe a aplicação dentro de uma moldura de smartphone e permite alternar entre as páginas principais do sistema.</p>
+
+    <h2>16. Referências</h2>
+    <p>TOKUMOTO, Ronie Cesar. Programação Front End. Maringá-PR: Unicesumar, 2018.</p>
+    <p>NOEL, André Abdala. Programação Front End. Florianópolis, SC: Arqué, 2025. 232 p.</p>
+    <p>SILVA, Maurício Samy. HTML5 - A linguagem de marcação que revolucionou a web. São Paulo: Novatec, 2021.</p>
+    <p>MDN Web Docs. Front-end web developer.</p>
+    <p>W3Schools. HTML Tutorial.</p>
+    <p>W3Schools. CSS Tutorial.</p>
+
+    <h2>17. Considerações Finais</h2>
+    <p>O sistema Davi Automações atende aos requisitos acadêmicos de criação de website Front-End completo. Ele possui quatro páginas interligadas, layout responsivo, menu funcional, formulário com validação JavaScript, recursos interativos, SEO básico, acessibilidade inicial, documentação e conteúdo original.</p>
+</body>
+</html>

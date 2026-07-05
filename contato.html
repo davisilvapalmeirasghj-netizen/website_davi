@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com a Davi Automações por meio de um formulário fictício com validação em JavaScript.">
+    <meta property="og:title" content="Contato Davi Automações | Formulário com validação">
+    <meta property="og:description" content="Página de contato fictícia com validação Front-End em JavaScript puro.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/img/davi-dashboard.svg">
+    <title>Contato Davi Automações | Formulário com validação</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Página inicial da Davi Automações">
+            <span class="brand-mark">DA</span>
+            <span>Davi Automações</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Abrir menu de navegação" aria-controls="main-navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="site-nav" id="main-navigation" aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="contato.html" aria-current="page">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container reveal">
+                <p class="eyebrow">Contato</p>
+                <h1>Simule uma solicitação para a equipe Davi Automações.</h1>
+                <p>Esta página utiliza validação em JavaScript puro e não envia dados para servidores externos.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-layout">
+                <aside class="contact-card reveal" aria-labelledby="contact-info-title">
+                    <h2 id="contact-info-title">Informações fictícias</h2>
+                    <p>Use os dados abaixo apenas como parte da narrativa do projeto acadêmico.</p>
+                    <ul class="contact-list">
+                        <li><strong>E-mail:</strong> contato@daviautomacoes.example</li>
+                        <li><strong>Telefone:</strong> 55 62 98123-2988</li>
+                        <li><strong>Localização:</strong> Rua dos Ipês, 245 - Setor Central, Goianira - GO</li>
+                        <li><strong>Horário:</strong> Segunda a sexta, das 9h às 18h</li>
+                    </ul>
+                </aside>
+
+                <form class="contact-form reveal" id="contact-form" novalidate>
+                    <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+
+                    <div class="form-group">
+                        <label for="name">Nome completo</label>
+                        <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error">
+                        <small class="field-error" id="name-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+                        <small class="field-error" id="email-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Telefone</label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="55 62 981232988" aria-describedby="phone-error">
+                        <small class="field-error" id="phone-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Assunto</label>
+                        <select id="subject" name="subject" aria-describedby="subject-error">
+                            <option value="">Selecione um assunto</option>
+                            <option value="diagnostico">Diagnóstico de indicadores</option>
+                            <option value="dashboards">Dashboards e relatórios</option>
+                            <option value="automacao">Automação de processos</option>
+                            <option value="outro">Outro assunto</option>
+                        </select>
+                        <small class="field-error" id="subject-error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="message" rows="6" aria-describedby="message-error"></textarea>
+                        <small class="field-error" id="message-error"></small>
+                    </div>
+
+                    <button class="button button-primary form-submit" type="submit">Enviar mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Davi Automações. Projeto acadêmico fictício.</p>
+            <p>Formulário demonstrativo sem backend.</p>
+        </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Voltar ao topo">↑</button>
+</body>
+</html>

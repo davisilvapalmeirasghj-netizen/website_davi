@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visualização mobile do website Davi Automações em formato de tela de celular.">
+    <title>Versão Mobile | Davi Automações</title>
+    <style>
+        :root {
+            --color-bg: #05070b;
+            --color-panel: #0b1f33;
+            --color-phone: #f8fbff;
+            --color-text: #f8fafc;
+            --color-muted: #cbd5e1;
+            --color-accent: #7dd3fc;
+            --color-border: rgba(203, 213, 225, 0.28);
+            --shadow-phone: 0 26px 80px rgba(0, 0, 0, 0.4);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--color-text);
+            background:
+                linear-gradient(135deg, rgba(5, 7, 11, 0.98), rgba(30, 96, 145, 0.84)),
+                var(--color-bg);
+        }
+
+        .mobile-preview {
+            display: grid;
+            grid-template-columns: minmax(260px, 360px) minmax(320px, 430px);
+            gap: clamp(1.5rem, 5vw, 4rem);
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 2rem;
+        }
+
+        .preview-info {
+            max-width: 360px;
+        }
+
+        .preview-info h1 {
+            margin: 0 0 1rem;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            line-height: 1.05;
+        }
+
+        .preview-info p {
+            margin: 0 0 1rem;
+            color: var(--color-muted);
+            line-height: 1.6;
+        }
+
+        .page-switcher {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-top: 1.5rem;
+        }
+
+        .page-switcher button {
+            min-height: 42px;
+            padding: 0.65rem 0.85rem;
+            color: var(--color-text);
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid var(--color-border);
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        .page-switcher button:hover,
+        .page-switcher button.is-active {
+            color: #07111f;
+            background: var(--color-accent);
+        }
+
+        .phone-shell {
+            width: min(100%, 420px);
+            margin-inline: auto;
+            padding: 16px;
+            background: #111827;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 34px;
+            box-shadow: var(--shadow-phone);
+        }
+
+        .phone-top {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 28px;
+        }
+
+        .speaker {
+            width: 78px;
+            height: 7px;
+            background: #334155;
+            border-radius: 999px;
+        }
+
+        .phone-screen {
+            width: 390px;
+            max-width: 100%;
+            height: min(78vh, 844px);
+            overflow: hidden;
+            background: var(--color-phone);
+            border: 1px solid #1f2937;
+            border-radius: 22px;
+        }
+
+        .phone-screen iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            background: #ffffff;
+        }
+
+        .phone-bottom {
+            display: flex;
+            justify-content: center;
+            padding-top: 12px;
+        }
+
+        .home-indicator {
+            width: 118px;
+            height: 5px;
+            background: #475569;
+            border-radius: 999px;
+        }
+
+        :focus-visible {
+            outline: 3px solid var(--color-accent);
+            outline-offset: 3px;
+        }
+
+        @media (max-width: 860px) {
+            .mobile-preview {
+                grid-template-columns: 1fr;
+                padding: 1rem;
+            }
+
+            .preview-info {
+                max-width: 100%;
+                text-align: center;
+            }
+
+            .page-switcher {
+                justify-content: center;
+            }
+
+            .phone-screen {
+                height: 720px;
+            }
+        }
+
+        @media (max-width: 440px) {
+            .mobile-preview {
+                padding: 0;
+                background: #ffffff;
+            }
+
+            .preview-info,
+            .phone-top,
+            .phone-bottom {
+                display: none;
+            }
+
+            .phone-shell {
+                width: 100%;
+                min-height: 100vh;
+                padding: 0;
+                border: 0;
+                border-radius: 0;
+                box-shadow: none;
+                background: #ffffff;
+            }
+
+            .phone-screen {
+                width: 100%;
+                height: 100vh;
+                border: 0;
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="mobile-preview">
+        <section class="preview-info" aria-labelledby="mobile-title">
+            <h1 id="mobile-title">Versão mobile do Davi Automações</h1>
+            <p>Esta página mostra o site dentro de uma tela de celular, mesmo quando aberta em um computador.</p>
+            <p>Use os botões abaixo para testar cada página com a formatação mobile real.</p>
+
+            <div class="page-switcher" aria-label="Selecionar página para visualização mobile">
+                <button type="button" class="is-active" data-page="index.html">Início</button>
+                <button type="button" data-page="sobre.html">Sobre</button>
+                <button type="button" data-page="servicos.html">Serviços</button>
+                <button type="button" data-page="contato.html">Contato</button>
+            </div>
+        </section>
+
+        <section class="phone-shell" aria-label="Pré-visualização em tela de celular">
+            <div class="phone-top" aria-hidden="true">
+                <span class="speaker"></span>
+            </div>
+
+            <div class="phone-screen">
+                <iframe id="mobile-frame" src="index.html" title="Site Davi Automações em visualização mobile"></iframe>
+            </div>
+
+            <div class="phone-bottom" aria-hidden="true">
+                <span class="home-indicator"></span>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const frame = document.querySelector("#mobile-frame");
+        const buttons = document.querySelectorAll("[data-page]");
+
+        buttons.forEach((button) => {
+            button.addEventListener("click", () => {
+                buttons.forEach((item) => item.classList.remove("is-active"));
+                button.classList.add("is-active");
+                frame.src = button.dataset.page;
+            });
+        });
+    </script>
+</body>
+</html>

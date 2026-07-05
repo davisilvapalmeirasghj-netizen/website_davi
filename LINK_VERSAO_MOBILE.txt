@@ -1,0 +1,32 @@
+Davi Automacoes - Link da Versao Mobile
+
+Este projeto nao possui uma URL separada para mobile, pois o site foi desenvolvido com layout responsivo.
+A versao mobile usa o mesmo link da versao desktop e se adapta automaticamente ao tamanho da tela.
+
+Link local da versao mobile em formato de tela de celular:
+http://localhost:5500/versao-mobile.html
+
+Link local principal do site responsivo:
+http://localhost:5500/index.html
+
+Paginas principais:
+http://localhost:5500/index.html
+http://localhost:5500/sobre.html
+http://localhost:5500/servicos.html
+http://localhost:5500/contato.html
+
+Como ativar o site localmente:
+1. Abra o PowerShell na pasta do projeto.
+2. Execute:
+   python -m http.server 5500
+
+Se o comando python nao estiver disponivel, tente:
+   py -m http.server 5500
+
+Como visualizar a versao mobile no navegador:
+1. Abra http://localhost:5500/versao-mobile.html
+2. A tela sera exibida dentro de uma moldura com proporcao de celular.
+3. Use os botoes Inicio, Sobre, Servicos e Contato para trocar a pagina exibida.
+
+Observacao:
+Em telas pequenas, o menu vira hamburger, os cards passam para uma coluna e o formulario se ajusta automaticamente.
